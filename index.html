@@ -100,7 +100,6 @@
       new THREE.MeshStandardMaterial({ color: 0xcc2222 })
     );
     hat.position.y = 2.5; hat.castShadow = true; santa.add(hat);
-[30.12.2026 14:06] Saidakbar☻: // Soqol
     const beard = new THREE.Mesh(
       new THREE.SphereGeometry(0.4, 12, 12),
       new THREE.MeshStandardMaterial({ color: 0xffffff })
@@ -193,7 +192,7 @@
       const light = new THREE.PointLight(0xffdd88, 1.8, 12);
       light.position.set(x, 3.4, z); scene.add(light);
       const bulb = new THREE.Mesh(
-[30.12.2026 14:06] Saidakbar☻: new THREE.SphereGeometry(0.2),
+new THREE.SphereGeometry(0.2),
         new THREE.MeshStandardMaterial({ color: 0xffd700, emissive: 0xffaa00, emissiveIntensity: 2 })
       );
       bulb.position.set(x, 3.4, z); scene.add(bulb);
@@ -292,7 +291,7 @@
     let score = 0;
     function dropGift() {
       const gift = new THREE.Group();
-[30.12.2026 14:06] Saidakbar☻: const box = new THREE.Mesh(
+      const box = new THREE.Mesh(
         new THREE.BoxGeometry(0.5, 0.5, 0.5),
         new THREE.MeshStandardMaterial({ color: 0xffd700, emissive: 0xaa7700 })
       );
